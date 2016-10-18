@@ -1,26 +1,8 @@
-Welcome to the Tapglue Developer Center. You'll find comprehensive guides and documentation to help you start working with Tapglue. Let's jump right in!
-
-## Getting Started
-
-[Introduction](introduction)
-
-[Create users](create-users)
-
-[Search users](search-users)
-
-[Connect users](connect-users)
-
-[Send events](send-events)
-
-[Create posts](create-posts)
-
-[Comments and Likes](comment-and-likes)
-
-[Display feeds](display-feeds)
-
-[Friends and Followers](friends-and-followers)
+Welcome to the Tapglue Developer Wiki. You'll find comprehensive guides and documentation to help you start working with Tapglue. Let's jump right in!
 
 ## Documentation
+
+[Introduction](introduction)
 
 [Overview](overview)
 
