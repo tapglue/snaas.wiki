@@ -1,24 +1,6 @@
-## Getting Started
+## Documentation
 
 [Introduction](introduction)
-
-[Create users](create-users)
-
-[Search users](search-users)
-
-[Connect users](connect-users)
-
-[Send events](send-events)
-
-[Create posts](create-posts)
-
-[Comments and Likes](comment-and-likes)
-
-[Display feeds](display-feeds)
-
-[Friends and Followers](friends-and-followers)
-
-## Documentation
 
 [Overview](overview)
 
