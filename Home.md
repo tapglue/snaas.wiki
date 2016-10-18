@@ -46,7 +46,7 @@ Welcome to the Tapglue Developer Center. You'll find comprehensive guides and do
 
 ## Users
 
-[The User Object](the-user-object)
+[The user object](the-user-object)
 
 [Authenticated user](authenticated-user)
 
@@ -74,90 +74,90 @@ Welcome to the Tapglue Developer Center. You'll find comprehensive guides and do
 
 ## Connections
 
-[The c]()
+[The connection object](the-connection-object)
 
-[]()
+[Create connection](create-connection)
 
-[]()
+[Delete connection](delete-connection)
 
-[]()
+[Social connections](social-connections)
 
-[]()
+[Retrieve following](retrieve-following)
 
-[]()
+[Retrieve followers](retrieve-followers)
 
-[]()
+[Retrieve friends](retrieve-friends)
 
-[]()
+[Retrieve pending](retrieve-pending)
 
-[]()
+[Retrieve confirmed](retrieve-confirmed)
 
-[]()
+[Retrieve rejected](retrieve-rejected)
 
 ## Events
 
-[]()
+[The events object](the-events-object)
 
-[]()
+[Create event](create-event)
 
-[]()
+[Retrieve event](retrieve-event)
 
-[]()
+[Update event](update-event)
 
-[]()
+[Delete event](delete-event)
 
-[]()
+[Retrieve user events](retrieve-user-events)
 
-[]()
+[System events](system-events)
 
 ## Posts
 
-[]()
+[The post object](the-post-object)
 
-[]()
+[Create post](create-post)
 
-[]()
+[Retrieve post](retrieve-post)
 
-[]()
+[Update post](update-post)
 
-[]()
+[Delete post](delete-post)
 
-[]()
+[Retrieve user posts](retrieve-user-posts)
 
-[]()
+[Retrieve all posts](retrieve-all-posts)
 
-[]()
+[Filter hashtags](filter-hashtags)
 
 ## Comments
 
-[]()
+[The comment object](the-comment-object)
 
-[]()
+[Create comment](create-comment)
 
-[]()
+[Update comment](update-comment)
 
-[]()
+[Delete comment](delete-comment)
 
-[]()
+[Retrieve comments](retrieve-comments)
 
 ## Likes
 
-[]()
+[The like object](the-like-object)
 
-[]()
+[Create like](create-like)
 
-[]()
+[Delete like](delete-like)
 
-[]()
+[Retrieve post likes](retrieve-post-likes)
 
-[]()
+[Retrieve user likes](retrieve-user-likes)
 
 ## Feeds
 
-[]()
+[Retrieve news feed](retrieve-news-feed)
 
-[]()
+[Retrieve posts feed](retrieve-posts-feed)
 
-[]()
+[Retrieve events feed](retrieve-events-feed)
 
-[]()
+[Retrieve user-centered feed](retrieve-user-centered-feed)
