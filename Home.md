@@ -13,16 +13,23 @@ Welcome to the Tapglue Developer Center. You'll find comprehensive guides and do
 []()
 
 []()
+
 []()
+
 []()
+
 []()
 
 ## Documentation
 
 []()
+
 []()
+
 []()
+
 []()
+
 []()
 []()
 []()
