@@ -134,30 +134,31 @@ Bellow you can find the error codes that are present in our system as of 27.11.2
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`4001`|authentication error|There was an authentication error.|
+|`4002`|both username and email are specified|In order for the authentication to work either user_name or email fields have to be specified but not both at the same time.|
+|`4003`|both username and email are empty|Both the user_name and the email fields are empty and at least one of them should have values.|
+|`4006`|error while reading application credentials|There was an error while reading the application credentials.|
+|`4007`|error while reading user credentials|There was an error while reading the application user credentials.|
+|`4008`|invalid email address|The e-mail address is invalid.|
+|`4009`|authorization method not supported|The authorization method is invalid.|
+|`4010`|password is empty|The password field is empty.|
+|`4011`|different passwords|The password value doesn't match the stored password value.|
+|`4012`|session token mismatch|The provided session token does not match the expected session token.|
+|`4013`|session token missing from request|The session token is missing from the request.|
 
 #### Server Errors
 
-|Code|Message|Description|
-|----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|Code|Message|
+|----|-------|
+|`5000`|image url is not valid|
+|`5001`|malformed json received|
+|`5002`|User-Agent header must be set|
+|`5003`|Content-Length header is invalid|
+|`5004`|Content-Length header missing|
+|`5005`|Content-Length header size mismatch|
+|`5006`|Content-Type header mismatch|
+|`5007`|Content-Type header empty|
+|`5009`|No known search terms supplied|
+|`5010`|Invalid float number|
+|`5011`|Payload too big|
+|`5012`|Empty request body|
