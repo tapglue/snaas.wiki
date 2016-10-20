@@ -24,8 +24,6 @@ Welcome to the Tapglue Developer Wiki. You'll find comprehensive guides and docu
 
 [Private fields](private-fields)
 
-[Changelog](changelog)
-
 ## Users
 
 [The user object](the-user-object)
