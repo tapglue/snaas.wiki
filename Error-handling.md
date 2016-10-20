@@ -75,24 +75,20 @@ Bellow you can find the error codes that are present in our system as of 27.11.2
 |----|-------|-----------|
 |`1500`|error while creating the application user|There was an internal error while creating an application user.|
 |`1501`|error while retrieving list of application users|There was an internal error while retrieving a list of application users|
-|`1502`|	
-error while reading the application user|There was an internal error while reading an application user|
+|`1502`|error while reading the application user|There was an internal error while reading an application user|
 |`1503`|error while creating the application user session|There was an internal error while creating a session for a user|
 |`1504`|error while deleting session|There was an error while deleting a session of a user|
 |`1505`|error while reading the application user session|There was an error while reading the session of the user|
 |`1506`|error while deleting all session|There was an error when trying to delete all the sessions of a user|
-|`1507`|	
-error while updating the application user session|There was an error while refreshing the user session|
-|`1508`|	
-error while updating the application user|There was an error while updating the user|
+|`1507`|error while updating the application user session|There was an error while refreshing the user session|
+|`1508`|error while updating the application user|There was an error while updating the user|
 |`1509`|user ID is missing|There was an internal error and the user ID could not be created properly|
 
 #### Connection Errors
 
 |Code|Message|Description|
 |----|-------|-----------|
-|`2000`|	
-connection already exists|The connection between users already exists|
+|`2000`|connection already exists|The connection between users already exists|
 |`2001`|connection not found|The connection between users was not found|
 |`2002`|unexpected connection type|The connection type is not supported.|
 |`2003`|user is connecting with itself|The user tried to connect to itself. At this time the API does not support such a use-case.|
@@ -105,8 +101,7 @@ connection already exists|The connection between users already exists|
 |`2500`|error while connecting the users|There was an internal error while creating the connection between the users.|
 |`2501`|error while creating the connection|There was an internal error while creating the connection between the users.|
 |`2502`|error while reading the connection|There was an internal error while reading the connection between the users.|
-|`2503`|	
-error while updating the connection|There was an internal error while updating the connection between users.|
+|`2503`|error while updating the connection|There was an internal error while updating the connection between users.|
 |`2504`|error while retrieving list of followers|There was an internal error while retrieving the list of followers for a user.|
 |`2505`|error while retrieving list of following|There was an internal error while retrieving the list of users being followed by a user.|
 |`2506`|error while retrieving list of friends|There was an internal error while retrieving the list of friends for a user.|
@@ -131,8 +126,7 @@ error while updating the connection|There was an internal error while updating t
 |----|-------|-----------|
 |`3500`|error while saving the event|There was an internal error while saving the event.|
 |`3501`|error while reading the event|There was an internal error while reading the event.|
-|`3502`|	
-failed to read the events|There was an internal error while retrieving a list of events.|
+|`3502`|failed to read the events|There was an internal error while retrieving a list of events.|
 |`3503`|error while updating the event|There was an internal error while updating an event.|
 |`3504`|event is missing ID|There was an internal error and the event ID could not be created properly|
 
