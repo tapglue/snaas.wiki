@@ -16,7 +16,7 @@ You can check the current rate limit and how many requests you've used already b
 
 **Example**
 
-```curl
+```bash
 curl -i https://api.tapglue.com/0.3/users/USER_ID \
 -u APP_TOKEN:SESSION_TOKEN \
 -H "User-Agent: Tapglue Test UA" \
@@ -25,8 +25,7 @@ curl -i https://api.tapglue.com/0.3/users/USER_ID \
 
 **Rate Limit Headers**
 
-```shell
-
+```bash
 HTTP/1.1 200 OK
 X-Ratelimit-Limit: 20000
 X-Ratelimit-Remaining: 19856
