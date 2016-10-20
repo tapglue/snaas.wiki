@@ -1,6 +1,7 @@
 We provide different visibilities to control the access to certain resources.
 
 |Visibility|Name|Description|
+|----------|----|-----------|
 |`10`|`Private`|Resources will only be visible to the current user itself and not to followers or friends.|
 |`20`|`Connection`|Resources will be visible to followers and friends as well.|
 |`30`|`Public`|Resources will be visible to any user in the community.|
