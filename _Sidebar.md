@@ -22,8 +22,6 @@
 
 [Private fields](private-fields)
 
-[Changelog](changelog)
-
 ## Users
 
 [The user object](the-user-object)
