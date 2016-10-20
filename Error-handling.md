@@ -73,81 +73,68 @@ Bellow you can find the error codes that are present in our system as of 27.11.2
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`1500`|error while creating the application user|There was an internal error while creating an application user.|
+|`1501`|error while retrieving list of application users|There was an internal error while retrieving a list of application users|
+|`1502`|	
+error while reading the application user|There was an internal error while reading an application user|
+|`1503`|error while creating the application user session|There was an internal error while creating a session for a user|
+|`1504`|error while deleting session|There was an error while deleting a session of a user|
+|`1505`|error while reading the application user session|There was an error while reading the session of the user|
+|`1506`|error while deleting all session|There was an error when trying to delete all the sessions of a user|
+|`1507`|	
+error while updating the application user session|There was an error while refreshing the user session|
+|`1508`|	
+error while updating the application user|There was an error while updating the user|
+|`1509`|user ID is missing|There was an internal error and the user ID could not be created properly|
 
 #### Connection Errors
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`2000`|	
+connection already exists|The connection between users already exists|
+|`2001`|connection not found|The connection between users was not found|
+|`2002`|unexpected connection type|The connection type is not supported.|
+|`2003`|user is connecting with itself|The user tried to connect to itself. At this time the API does not support such a use-case.|
+|`2004`|users are not connected|There are no connections between the users.|
 
 #### Internal Connection Errors
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`2500`|error while connecting the users|There was an internal error while creating the connection between the users.|
+|`2501`|error while creating the connection|There was an internal error while creating the connection between the users.|
+|`2502`|error while reading the connection|There was an internal error while reading the connection between the users.|
+|`2503`|	
+error while updating the connection|There was an internal error while updating the connection between users.|
+|`2504`|error while retrieving list of followers|There was an internal error while retrieving the list of followers for a user.|
+|`2505`|error while retrieving list of following|There was an internal error while retrieving the list of users being followed by a user.|
+|`2506`|error while retrieving list of friends|There was an internal error while retrieving the list of friends for a user.|
 
 #### Event Errors
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`3000`|you must specify either a radius or a how many nearest events you want|Neither the parameter for distance or the count of how many objects should be retrieved has been specified for location searching.|
+|`3001`|Location radius can't be smaller than 2 meters|The radius for a location area can't be smaller than 2 meters.|
+|`3002`|event id is not valid|The event id is not a valid one.|
+|`3003`|event id is already set|The event id is already set and should not be.|
+|`3004`|event visibility is invalid|The event visibility level is incorrect.|
+|`3005`|event visibility is missing|The event visibility level is missing.|
+|`3006`|near events limits not within accepted bounds|You can request at least one event and at most 200 events when searching for events within a location.|
+|`3007`|event not found|The specified event was not found.|
+|`3008`|type must be between 1 and 30 characters|The event type must be between 1 and 30 characters in length.|
 
 #### Internal Event Errors
 
 |Code|Message|Description|
 |----|-------|-----------|
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
-|``|||
+|`3500`|error while saving the event|There was an internal error while saving the event.|
+|`3501`|error while reading the event|There was an internal error while reading the event.|
+|`3502`|	
+failed to read the events|There was an internal error while retrieving a list of events.|
+|`3503`|error while updating the event|There was an internal error while updating an event.|
+|`3504`|event is missing ID|There was an internal error and the event ID could not be created properly|
 
 #### Authentication Errors
 
