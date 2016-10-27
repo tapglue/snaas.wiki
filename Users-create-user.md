@@ -10,22 +10,22 @@ Create users in your app, when they are seen for the first time.
 |----|----|
 |`user_name`|string|
 |`custom_id`|string|
-|`social_ids`|string|
+|`social_ids`|[string]|
 |`password`|string|
 |`first_name`|string|
 |`last_name`|string|
 |`about`|string|
 |`email`|string|
 |`url`|string|
-|`images`|string|
-|`metadata`|string|
-|`private`|string|
-|`is_friend`|string|
-|`is_follower`|string|
-|`is_followed`|string|
-|`friend_count`|string|
-|`follower_count`|string|
-|`followed_count`|string|
+|`images`|object|
+|`metadata`|object|
+|`private`|object|
+|`is_friend`|boolean|
+|`is_follower`|boolean|
+|`is_followed`|boolean|
+|`friend_count`|int|
+|`follower_count`|int|
+|`followed_count`|int|
 
 **Example**
 
