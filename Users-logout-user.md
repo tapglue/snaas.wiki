@@ -2,7 +2,7 @@ Logging out users will destroy the session token.
 
 **Endpoint**
 
-`POST https://api.tapglue.com/0.4/me/logout`
+`DELETE https://api.tapglue.com/0.4/me/logout`
 
 **Example**
 
