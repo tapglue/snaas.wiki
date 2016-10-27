@@ -2,7 +2,7 @@ Find users more efficiently by searching for specific keywords or attributes.
 
 **Endpoint**
 
-`POST https://api.tapglue.com/0.4/users/search?q=criteria`
+`GET https://api.tapglue.com/0.4/users/search?q=criteria`
 
 **Example**
 
