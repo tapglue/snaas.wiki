@@ -2,7 +2,7 @@ Create a post when a user want to write a custom story.
 
 **Endpoint**
 
-`GET https://api.tapglue.com/0.4/posts`
+`POST https://api.tapglue.com/0.4/posts`
 
 **Params**
 
