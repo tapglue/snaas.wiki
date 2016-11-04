@@ -11,7 +11,6 @@ Using the Tapglue API makes it super easy to build these kind of experiences. To
   * create & login users
   * search users
   * connect users
-  * send events
   * create posts
   * create comments & likes on posts 
   * display feeds
