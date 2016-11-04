@@ -1,3 +1,5 @@
+Retrieve the feed with events only targeting the current users themselves.
+
 **Endpoint**
 
 `GET https://api.tapglue.com/0.4/me/feed/notifications/self`
