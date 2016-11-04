@@ -6,15 +6,7 @@ Before we jump into the implementation, here is a simple example of what a socia
 
 [![Overview](https://s18.postimg.org/u0gy5hljd/image.png)](https://postimg.org/image/caf9kg7yd/)
 
-Using the Tapglue API makes it super easy to build these kind of experiences. To get you started we have created a quick guide that will show you how to: 
-
-  * create & login users
-  * search users
-  * connect users
-  * create posts
-  * create comments & likes on posts 
-  * display feeds
-  * handle errors
+Using the Tapglue API makes it super easy to build these kind of experiences.
 
 These simple steps are the basis to create great use cases on top of our API, build your own community and provide a rich social experience to your users. 
 
