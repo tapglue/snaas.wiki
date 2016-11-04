@@ -72,22 +72,6 @@
 
 [Retrieve rejected](retrieve-rejected)
 
-## Events
-
-[The events object](the-events-object)
-
-[Create event](create-event)
-
-[Retrieve event](retrieve-event)
-
-[Update event](update-event)
-
-[Delete event](delete-event)
-
-[Retrieve user events](retrieve-user-events)
-
-[System events](system-events)
-
 ## Posts
 
 [The post object](the-post-object)
