@@ -2,7 +2,7 @@ Login users will generate a valid session token if you're using our user managem
 
 **Endpoint**
 
-`POST https://api.tapglue.com/0.4/users/login`
+`POST https://api.tapglue.com/0.4/me/login`
 
 **Params**
 
@@ -15,7 +15,7 @@ Login users will generate a valid session token if you're using our user managem
 **Example**
 
 ```bash
-curl https://api.tapglue.com/0.4/users/login \
+curl https://api.tapglue.com/0.4/me/login \
     -u [[app:key]]: \
     -H "User-Agent: Tapglue Test UA" \
     -H 'Accept: application/json' \
