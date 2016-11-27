@@ -40,8 +40,6 @@
 
 [Logout user](users-logout-user)
 
-[Recommended users](users-recommended-users)
-
 ## Search
 
 [Search user](users-search-user)
