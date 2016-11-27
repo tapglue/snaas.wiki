@@ -42,8 +42,6 @@ Welcome to the Tapglue Developer Wiki. You'll find comprehensive guides and docu
 
 [Logout user](users-logout-user)
 
-[Recommended users](users-recommended-users)
-
 ## Search
 
 [Search user](users-search-user)
